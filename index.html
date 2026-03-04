@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cozy Hello World</title>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="card">
+            <div class="lang-switch">
+                <select id="languageSelector">
+                    <option value="zh-TW">🇹🇼 繁體中文</option>
+                    <option value="en">🇺🇸 English</option>
+                    <option value="jp">🇯🇵 日本語</option>
+                    <option value="fr">🇫🇷 Français</option>
+                    <option value="es">🇪🇸 Español</option>
+                </select>
+            </div>
+
+            <div class="content">
+                <div class="icon-wrapper">
+                    <i class="fas fa-sun" id="timeIcon"></i>
+                </div>
+                <h1 id="greeting">你好，世界</h1>
+                <p id="subGreeting">願你有個溫暖的早晨</p>
+            </div>
+
+            <div class="actions">
+                <button id="btnSpeak" title="朗讀">
+                    <i class="fas fa-volume-up"></i> <span id="btnTextSpeak">聆聽</span>
+                </button>
+                <button id="btnCopy" title="複製">
+                    <i class="far fa-copy"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
